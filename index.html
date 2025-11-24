@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Secret Box</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">Secret Box</div>
+    <a class="home-btn" href="landing.html">Home</a>
+  </header>
+
+  <main id="mainArea">
+    <section id="intro" class="card">
+      <h1>Secret Box</h1>
+      <p class="sub">Enter your name to start the mystery drop</p>
+
+      <div class="name-row">
+        <input id="playerName" type="text" placeholder="Your name..." autocomplete="off" />
+        <button id="startBtn" type="button" class="pink">Start</button>
+      </div>
+      <p class="note">* Each browser can claim only once — item will be locked in this browser.</p>
+    </section>
+
+    <section id="game" class="card hidden">
+      <div class="info">
+        <div id="playerLabel">Player: <strong id="playerLabelName"></strong></div>
+        <div id="remainingText">Items remaining for you: <span id="remainingCount">0</span></div>
+        <div id="itemsBadge" class="badge">0 Items · 0 Secret</div>
+      </div>
+
+      <div class="frame" id="frame">
+        <video id="assetVideo" width="420" height="280" playsinline muted></video>
+      </div>
+
+      <div class="controls">
+        <button id="shuffleBtn" class="pink" disabled>Shuffle</button>
+        <button id="claimBtn" class="pink outlined" disabled>Claim</button>
+      </div>
+
+      <div class="result">You got: <span id="resultName">—</span></div>
+    </section>
+  </main>
+
+  <!-- simple modal (hidden by default) -->
+  <div id="modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-card">
+      <div id="modalMessage">Success!</div>
+      <button id="modalClose" class="pink">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

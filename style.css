@@ -1,0 +1,32 @@
+:root{
+  --pink:#ff2f8f;
+  --light:#fff1f8;
+  --muted:#f7f3f5;
+  --dark:#333;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#fdeef7,#fff);color:var(--dark)}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 28px}
+.logo{font-weight:700;color:var(--pink);font-size:20px}
+.home-btn{border:2px solid var(--pink);padding:8px 14px;border-radius:20px;color:var(--pink);text-decoration:none}
+main{max-width:980px;margin:20px auto;padding:20px}
+.card{background:rgba(255,255,255,0.85);padding:28px;border-radius:12px}
+h1{color:var(--pink);text-align:center;margin:0;font-size:40px}
+.sub{text-align:center;color:#666;margin-top:6px}
+.name-row{display:flex;gap:12px;margin:20px 0}
+.name-row input{flex:1;padding:12px;border-radius:14px;border:2px solid #f0cbe1;background:#fff}
+button.pink{background:var(--pink);color:#fff;border:none;padding:10px 16px;border-radius:14px;cursor:pointer}
+button.outlined{background:#fff;border:2px solid var(--pink);color:var(--pink)}
+.note{color:#777;font-size:13px;margin-top:6px}
+.hidden{display:none}
+.info{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.badge{background:var(--pink);color:#fff;padding:6px 10px;border-radius:20px}
+.frame{width:420px;height:280px;border:6px dashed rgba(255,0,119,0.15);border-radius:12px;display:flex;align-items:center;justify-content:center;margin:0 auto;background:#fff}
+.controls{display:flex;gap:12px;justify-content:center;margin-top:14px}
+.result{text-align:center;margin-top:18px;color:var(--pink);font-weight:700}
+
+/* modal */
+.modal{position:fixed;left:0;top:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.15);pointer-events:auto}
+.modal.hidden{display:none;pointer-events:none}
+.modal-card{background:#fff;padding:22px;border-radius:10px;min-width:260px;text-align:center}
